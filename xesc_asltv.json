@@ -2436,6 +2436,22 @@
       "audioOnly": true
     },
 {
+      "id": "youtube_pickandroll",
+      "name": "Pick&Roll Bàsquet",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@PickandRollTV",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_neumatico",
+      "name": "Neumático Inter MotoGP",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@NeumaticoIntermedioNI",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
       "id": "youtube_claude",
       "name": "Música Relax Claude",
       "type": "youtube_live",
