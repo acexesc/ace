@@ -2411,11 +2411,35 @@
     }
   ],
   "youtubeRadios": [
-    {
+   {
+      "id": "youtube_jijantes",
+      "name": "Jijantes",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@GerardRomerotv",
+      "enabled": true,
+      "audioOnly": true
+    },
+ {
+      "id": "youtube_chiringuito",
+      "name": "Chiringuito",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@ChiringuitoTvInside",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
       "id": "youtube_soymotor",
       "name": "SoyMotor",
       "type": "youtube_live",
       "channelUrl": "https://www.youtube.com/@SoyMotor",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_claude",
+      "name": "Música Relax Claude",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@claude",
       "enabled": true,
       "audioOnly": true
     }
