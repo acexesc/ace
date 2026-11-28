@@ -2410,6 +2410,16 @@
       ]
     }
   ],
+  "youtubeRadios": [
+    {
+      "id": "youtube_soymotor",
+      "name": "SoyMotor",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@SoyMotor",
+      "enabled": true,
+      "audioOnly": true
+    }
+  ],
   "apks": [
     {
       "name": "AceServe Firestick",
