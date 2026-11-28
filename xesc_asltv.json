@@ -7,8 +7,10 @@
   "msginfo": "",
   "appUpdate": {
     "url": "http://xesc.top:8000/file/ASLTV.apk",
-    "version": "1.3.3",
-    "description": "Correcció d'errors i millores de rendiment"
+    "version": "1.4.0",
+    "description": "- Memòria de la configuració d'àudio de cada canal.
+- Reproducció d'àudio de retransmissions en directe de YouTube.
+- Suport per a delay negatiu de l'àudio."
   },
   "bannerImage": "http://xesc.top:8081/thmb/banner.png",
   "groups": [
