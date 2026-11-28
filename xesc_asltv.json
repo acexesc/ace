@@ -2476,6 +2476,14 @@
       "version": "1.3.3",
       "description": "ASLTV nova versió",
       "image": "http://xesc.top:8081/thmb/logo2.png"
+    },
+{
+      "name": "ASLTV Beta",
+      "url": "http://xesc.top:8000/file/ASLTV_beta.apk",
+      "armv": 8,
+      "version": "1.4.0",
+      "description": "ASLTV nova versió - En proves",
+      "image": "http://xesc.top:8081/thmb/logo2.png"
     }
   ]
 }
