@@ -2431,7 +2431,7 @@
     },
 {
       "id": "youtube_soymotor",
-      "name": "SoyMotor",
+      "name": "SoyMotor F1",
       "type": "youtube_live",
       "channelUrl": "https://www.youtube.com/@SoyMotor",
       "enabled": true,
@@ -2450,6 +2450,14 @@
       "name": "Neumático Inter MotoGP",
       "type": "youtube_live",
       "channelUrl": "https://www.youtube.com/@NeumaticoIntermedioNI",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_fransantaclara",
+      "name": "Fransantaclara MotoGP",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@fransantaclara",
       "enabled": true,
       "audioOnly": true
     },
