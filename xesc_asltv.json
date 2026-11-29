@@ -2460,14 +2460,6 @@
       "channelUrl": "https://www.youtube.com/@fransantaclara",
       "enabled": true,
       "audioOnly": true
-    },
-{
-      "id": "youtube_claude",
-      "name": "Música Relax Claude",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@claude",
-      "enabled": true,
-      "audioOnly": true
     }
   ],
   "apks": [
