@@ -24,7 +24,7 @@
           "url": "acestream://f43ef903dc750610978b47df47a0cb389413fe61",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "DAZN.LALIGA.es"
+          "epgId": "DAZN.LaLiga.es"
         },
         {
           "name": "DAZN LaLiga",
@@ -67,7 +67,7 @@
           "url": "acestream://c976c7b37964322752db562b4ad65515509c8d36",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "DAZN.LALIGA.2.es"
+          "epgId": "DAZN.LaLiga.2.es"
         },
         {
           "name": "DAZN LaLiga 2",
@@ -164,17 +164,13 @@
           "name": "Match! Football 1 🇷🇺",
           "image": "https://head-media.ru/wp-content/uploads/2020/09/match-747x621.jpg",
           "url": "acestream://016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc",
-          "lite": true,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "match_football_1.ru"
+          "lite": true
         },
         {
           "name": "Match! Football 2 🇷🇺",
           "image": "https://head-media.ru/wp-content/uploads/2020/09/match-747x621.jpg",
           "url": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
-          "lite": true,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "match_football_2.ru"
+          "lite": true
         },
         {
           "name": "Ziggo Sports 🇳🇱",
@@ -182,7 +178,7 @@
           "url": "acestream://fcd7621df513f600652b4813d5d8fd1daed60058",
           "lite": false,
           "epgfile": "epg_ripper_NL1.xml.gz",
-          "epgId": "Ziggo.Sport.nl"
+          "epgId": "Ziggo.Sport.1.nl"
         },
         {
           "name": "Ziggo Sports 2 🇳🇱",
@@ -214,7 +210,7 @@
           "url": "acestream://36cad67fed5a739757a9db844a551aa845a8d51b",
           "lite": false,
           "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "DAZN.2.pt",
+          "epgId": "DAZN.1.pt",
           "epghora": -2
         },
         {
@@ -237,17 +233,13 @@
           "name": "PimpleTV 🇹🇷",
           "image": "https://sportball24.com/media/photos/2025/0115/pimpletv-729209_472571.jpeg",
           "url": "acestream://8442b5c7c99e5af57c2c40c1e28153072968988a",
-          "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "pimpletv.tr"
+          "lite": false
         },
         {
           "name": "Turkmenistan Sport 🇹🇲",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ3vIrt_oEJC--gHStd9UmsZB68zvk5KwCvw&s",
           "url": "acestream://c3f5acd35086090c5fc815b961006630248b7dc0",
-          "lite": false,
-          "epgfile": "epg_ripper_TM1.xml.gz",
-          "epgId": "turkmenistan_sport.tm"
+          "lite": false
         },
         {
           "name": "Turkmenistan Sport 🇹🇲",
@@ -306,7 +298,7 @@
           "url": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Liga.de.Campeones.es"
+          "epgId": "Movistar.Liga.de.Campeones.es"
         },
         {
           "name": "M+ Champions 1",
@@ -334,7 +326,7 @@
           "url": "acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Liga.de.Campeones.2.es"
+          "epgId": "Movistar.Liga.de.Campeones.2.es"
         },
         {
           "name": "M+ Champions 2",
@@ -357,7 +349,7 @@
           "url": "acestream://df5cc2ad032952b5ea9730eb943892a3f72b1478",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Liga.de.Campeones.3.es"
+          "epgId": "Movistar.Liga.de.Campeones.3.es"
         },
         {
           "name": "M+ Champions 3",
@@ -380,7 +372,7 @@
           "url": "acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Liga.de.Campeones.4.es"
+          "epgId": "Movistar.Liga.de.Campeones.4.es"
         },
         {
           "name": "M+ MultiChampions 4",
@@ -393,7 +385,7 @@
           "url": "acestream://fcd7621df513f600652b4813d5d8fd1daed60058",
           "lite": true,
           "epgfile": "epg_ripper_NL1.xml.gz",
-          "epgId": "Ziggo.Sport.nl"
+          "epgId": "Ziggo.Sport.1.nl"
         },
         {
           "name": "Ziggo Sports 2 🇳🇱",
@@ -418,7 +410,7 @@
           "url": "acestream://6c5e9bcc44d40423acfa5870a173c98213754af7",
           "lite": false,
           "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "TRT.1.HD.tr",
+          "epgId": "TRT.SPOR.HD.tr",
           "epghora": 1
         },
         {
@@ -426,8 +418,8 @@
           "image": "https://static.bianet.org/system/uploads/1/articles/spot_image/000/121/126/original/trt_gr.jpg",
           "url": "acestream://8385188c9ae78dd8efd80ac061eb863d264d8f4f",
           "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "TRT.1.HD.tr",
+          "epgfile": "epg_ripper_TR3.xml.gz",
+          "epgId": "TRT.SPOR.YILDIZ.tr",
           "epghora": 1
         },
         {
@@ -499,24 +491,24 @@
           "image": "https://fussball.hatcoach.org/sender/sky-sport-austria.png",
           "url": "acestream://eec3f8107e008cec3679f76e078deeefd1348a3e",
           "lite": false,
-          "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "Sky.Sport.1.at"
+          "epgfile": "epg_ripper_DE1.xml.gz",
+          "epgId": "Sky.Sport.Austria.1.HD.de"
         },
         {
           "name": "SKY Sport Aus 2 🇦🇹",
           "image": "https://fussball.hatcoach.org/sender/sky-sport-austria.png",
           "url": "acestream://ce4ae0c3491acd4272340029139ba25642e2516b",
           "lite": false,
-          "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "Sky.Sport.2.at"
+          "epgfile": "epg_ripper_DE1.xml.gz",
+          "epgId": "Sky.Sport.Austria.2.HD.de"
         },
         {
           "name": "SKY Sport Aus 3 🇦🇹",
           "image": "https://fussball.hatcoach.org/sender/sky-sport-austria.png",
           "url": "acestream://a435581e6cba56972e48cf4519d1b2af735eec2f",
           "lite": false,
-          "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "Sky.Sport.3.at"
+          "epgfile": "epg_ripper_DE1.xml.gz",
+          "epgId": "Sky.Sport.Austria.3.HD.de"
         }
       ]
     },
@@ -530,7 +522,7 @@
           "url": "acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Deportes.es"
+          "epgId": "Movistar.Deportes.1.es"
         },
         {
           "name": "M+ Deportes 1",
@@ -568,7 +560,7 @@
           "url": "acestream://3774d8feab016ca766b35ea8488e7514ca30e0ee",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Deportes.2.es"
+          "epgId": "Movistar.Deportes.2.es"
         },
         {
           "name": "M+ Deportes 2",
@@ -601,7 +593,7 @@
           "url": "acestream://985896872c52d04030c112ca99584046d022a349",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Deportes.3.es"
+          "epgId": "Movistar.Deportes.3.es"
         },
         {
           "name": "Vamos",
@@ -609,7 +601,7 @@
           "url": "acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Vamos.es"
+          "epgId": "#Vamos.es"
         },
         {
           "name": "Vamos",
@@ -647,15 +639,13 @@
           "url": "acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Vamos.es"
+          "epgId": "M+.Vamos.2.es"
         },
         {
           "name": "Vamos Ellas",
           "image": "http://xesc.top:8081/thmb/ellasvamos.png",
           "url": "acestream://af636e7b1747cf868eedf242b96bd98f8fbbed4f",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.Ellas.V.es"
+          "lite": false
         },
         {
           "name": "Vamos Ellas",
@@ -674,7 +664,7 @@
           "url": "acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "Movistar.Plus.es"
+          "epgId": "Movistar.Plus+.es"
         },
         {
           "name": "M+ Plus",
@@ -712,7 +702,7 @@
           "url": "acestream://de88ed8716612d9c548df63a168fbdd96843dd20",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "Movistar.Acción.es"
+          "epgId": "Acción.por.M+.es"
         },
         {
           "name": "M+ Golf",
@@ -728,7 +718,7 @@
           "url": "acestream://87bb542f974b6b9e89d0f2e20ed6dc93426f4be0",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "LALIGA.TV.HYPERMOTION.es"
+          "epgId": "LaLiga.TV.Hypermotion.es"
         },
         {
           "name": "Hypermotion 1",
@@ -751,7 +741,7 @@
           "url": "acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "LALIGA.TV.HYPERMOTION.2.es"
+          "epgId": "LaLiga.TV.Hypermotion.2.es"
         },
         {
           "name": "Eurosport",
@@ -759,7 +749,7 @@
           "url": "acestream://48a589dbeab3544662fafd79888aada7d834cfe9",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "Eurosport.es"
+          "epgId": "Eurosport.1.es"
         },
         {
           "name": "Eurosport",
@@ -848,7 +838,7 @@
           "url": "acestream://9a81584b459dbcf71f765463cccd643c59894d74",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_eventos_1.es"
+          "epgId": "DAZN.3.es"
         },
         {
           "name": "Dazn Eventos 2",
@@ -856,7 +846,7 @@
           "url": "acestream://7a90838e67f415e70fd7c9bb87edeb2da5db1725",
           "lite": false,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_eventos_2.es"
+          "epgId": "DAZN.4.es"
         }
       ]
     },
@@ -868,9 +858,7 @@
           "name": "Dazn MotoGP",
           "image": "http://xesc.top:8081/thmb/daznmgp.png",
           "url": "acestream://c53bdb3be55d12c5188d25085f1bb16911c15cea",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "Moto.GP.es"
+          "lite": true
         },
         {
           "name": "Dazn MotoGP",
@@ -924,7 +912,7 @@
           "url": "acestream://988f4d88d74ec0d2b3584f6c7e067fcbdb501115",
           "lite": true,
           "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "Servus.TV.HD.at"
+          "epgId": "SERVUS.TV.at"
         },
         {
           "name": "Ziggo Sports 🇳🇱",
@@ -932,7 +920,7 @@
           "url": "acestream://fcd7621df513f600652b4813d5d8fd1daed60058",
           "lite": true,
           "epgfile": "epg_ripper_NL1.xml.gz",
-          "epgId": "Ziggo.Sport.nl"
+          "epgId": "Ziggo.Sport.1.nl"
         },
         {
           "name": "Polsat Sport 1 🇵🇱",
@@ -954,9 +942,7 @@
           "name": "Magenta Sport 5 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://428b92f3c71cd3cbf66ef6193808b39d16a52730",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         }
       ]
     },
@@ -1078,7 +1064,7 @@
           "url": "acestream://0dfa37340ca0300a41f7a78bd3a0f024c3296974",
           "lite": false,
           "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "orf_sport_1.at"
+          "epgId": "ORF.SPORT1+.at"
         },
         {
           "name": "Eleven 1 🇵🇱",
@@ -1086,7 +1072,7 @@
           "url": "acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "eleven_1.pl"
+          "epgId": "Eleven.Sports.1.HD.pl"
         }
       ]
     },
@@ -1098,9 +1084,7 @@
           "name": "Dazn ACB 1",
           "image": "https://i0.wp.com/jungle-team.com/wp-content/uploads/2025/12/baloncesto.png",
           "url": "acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_acb_1.es"
+          "lite": true
         },
         {
           "name": "Dazn ACB 1",
@@ -1121,9 +1105,7 @@
           "name": "Dazn ACB 2",
           "image": "https://i0.wp.com/jungle-team.com/wp-content/uploads/2025/12/baloncesto.png",
           "url": "acestream://fc912a111ea5a88e02b858b5014d2358b11c84ac",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_acb_2.es"
+          "lite": true
         },
         {
           "name": "Dazn ACB 2",
@@ -1139,9 +1121,7 @@
           "name": "Dazn ACB 3",
           "image": "https://i0.wp.com/jungle-team.com/wp-content/uploads/2025/12/baloncesto.png",
           "url": "acestream://95125f755562c0ffcb44abd94e338bd65472afea",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_acb_3.es"
+          "lite": true
         },
         {
           "name": "Dazn ACB 3",
@@ -1157,9 +1137,7 @@
           "name": "Movistar+ Baloncesto 1",
           "image": "https://www.mundoplus.tv/wp-content/uploads/2026/05/movistar_baloncesto_logo.jpg",
           "url": "acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_acb_3.es"
+          "lite": false
         },
         {
           "name": "Movistar+ Baloncesto 1",
@@ -1180,17 +1158,13 @@
           "name": "Movistar+ Baloncesto 2",
           "image": "https://www.mundoplus.tv/wp-content/uploads/2026/05/movistar_baloncesto_logo.jpg",
           "url": "acestream://ad50a4fcd5fc51b2fdfaba02216e3e1ee7c310d8",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_acb_3.es"
+          "lite": false
         },
         {
           "name": "Movistar+ Baloncesto 2",
           "image": "https://www.mundoplus.tv/wp-content/uploads/2026/05/movistar_baloncesto_logo.jpg",
           "url": "acestream://1aedb9d609bbfec87c2614d126a384a1f0ae136f",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "dazn_acb_3.es"
+          "lite": false
         },
         {
           "name": "Sport Klub 🇵🇱",
@@ -1204,25 +1178,19 @@
           "name": "Spor Smart 1 🇹🇷",
           "image": "https://assets.goal.com/images/v3/bltf1f8226450db8146/cdff15ec63b6dc4ac3eef7c51433d3f87e3afe83.jpg",
           "url": "acestream://9bc4c83abc04cb94a885e9de9a88aef98285d564",
-          "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "spor_smart_1.tr"
+          "lite": false
         },
         {
           "name": "Spor Smart 2 🇹🇷",
           "image": "https://assets.goal.com/images/v3/bltf1f8226450db8146/cdff15ec63b6dc4ac3eef7c51433d3f87e3afe83.jpg",
           "url": "acestream://d634b448b68285e3fc175ac148c479d130fe4d4d",
-          "lite": true,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "spor_smart_1.tr"
+          "lite": true
         },
         {
           "name": "Sport 4 🇮🇱",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/irxvmy1627494303.png",
           "url": "acestream://440265fecde5d316e06fea019775208cf4c3feec",
-          "lite": false,
-          "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "lite": false
         },
         {
           "name": "Dazn 3 🇵🇹",
@@ -1236,17 +1204,13 @@
           "name": "TV Start 🇷🇺",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/vocmrg1643137294.png",
           "url": "acestream://4b129146077c1e357e4ab341448b9fb629f939dc",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "tv_start.ru"
+          "lite": false
         },
         {
           "name": "Mir Basketbola 🇷🇺",
           "image": "https://www.cableman.ru/sites/default/files/mir_basketbola.png",
           "url": "acestream://c4acde347445b0a07a9e8695b4254bee2b2df570",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "mir_basketbola.ru"
+          "lite": false
         },
         {
           "name": "Sport 5 🇮🇱",
@@ -1254,31 +1218,25 @@
           "url": "acestream://df6a549d5defc547f34eb52c114ff08d8332fe13",
           "lite": false,
           "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "epgId": "5SPORT.HD.il"
         },
         {
           "name": "Magenta Sport 3 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_3.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 4 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://1fb794b1503c5955b75ea0106ee6360b80d78849",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 5 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://428b92f3c71cd3cbf66ef6193808b39d16a52730",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         }
       ]
     },
@@ -1353,7 +1311,7 @@
           "url": "acestream://c9c062941fbecb16ce29437f346ea7177d720898",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "fox_sports_1.us"
+          "epgId": "FS1.Fox.Sports.1.HD.us2"
         },
         {
           "name": "FOX SPORTS 2 🇺🇸",
@@ -1361,7 +1319,7 @@
           "url": "acestream://cba8d369eac629b577750edb90370cd1c5fb03b7",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "FS1.Fox.Sports.2.HD.us2"
+          "epgId": "FS2.Fox.Sports.2.HD.us2"
         },
         {
           "name": "Sky Sport+ 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1393,14 +1351,14 @@
           "url": "acestream://df6a549d5defc547f34eb52c114ff08d8332fe13",
           "lite": true,
           "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "epgId": "5SPORT.HD.il"
         },
         {
           "name": "Setanta Sports 1 🇪🇺",
           "image": "https://setantasports.com/wp-content/uploads/2025/03/logoyosat.png",
           "url": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
           "lite": false,
-          "epgfile": "epg_ripper_EU1.xml.gz",
+          "epgfile": "epg_ripper_LV1.xml.gz",
           "epgId": "Setanta.Sports.1.HD.lv"
         }
       ]
@@ -1415,7 +1373,7 @@
           "url": "acestream://039fae21c9e7e5214d3d898cba80863e37e623ac",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "tennis_channel.us"
+          "epgId": "Tennis.Channel.HD.us2"
         },
         {
           "name": "Dazn 1 🇵🇹",
@@ -1423,7 +1381,7 @@
           "url": "acestream://36cad67fed5a739757a9db844a551aa845a8d51b",
           "lite": false,
           "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "dazn_1.pt"
+          "epgId": "DAZN.1.pt"
         },
         {
           "name": "Dazn 2 🇵🇹",
@@ -1431,7 +1389,7 @@
           "url": "acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
           "lite": false,
           "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "dazn_2.pt"
+          "epgId": "DAZN.2.pt"
         },
         {
           "name": "Dazn 3 🇵🇹",
@@ -1439,7 +1397,7 @@
           "url": "acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
           "lite": false,
           "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "dazn_3.pt"
+          "epgId": "DAZN.3.pt"
         },
         {
           "name": "Dazn 4 🇵🇹",
@@ -1447,7 +1405,7 @@
           "url": "acestream://0f32c0131a2d9444996410801f4e18b04384db98",
           "lite": false,
           "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "dazn_4.pt"
+          "epgId": "DAZN.4.pt"
         },
         {
           "name": "Dazn 5 🇵🇹",
@@ -1455,15 +1413,13 @@
           "url": "acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a",
           "lite": false,
           "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "dazn_5.pt"
+          "epgId": "DAZN.5.pt"
         },
         {
           "name": "Dazn 6 🇵🇹",
           "image": "https://www.pngfind.com/pngs/m/344-3440838_eleven-sports-logo-eleven-sports-network-logo-.png",
           "url": "acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80",
-          "lite": false,
-          "epgfile": "epg_ripper_PT1.xml.gz",
-          "epgId": "dazn_6.pt"
+          "lite": false
         },
         {
           "name": "Bein Sport 1 🇫🇷",
@@ -1471,7 +1427,7 @@
           "url": "acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
           "lite": false,
           "epgfile": "epg_ripper_FR1.xml.gz",
-          "epgId": "bein_sport_1.fr"
+          "epgId": "beIN.SPORTS.1.fr"
         },
         {
           "name": "Bein Sport 2 🇫🇷",
@@ -1479,7 +1435,7 @@
           "url": "acestream://edb507e38394d614c9ff55805c9d354ae13210bc",
           "lite": false,
           "epgfile": "epg_ripper_FR1.xml.gz",
-          "epgId": "bein_sport_2.fr"
+          "epgId": "beIN.SPORTS.2.fr"
         },
         {
           "name": "Bein Sport 3 🇫🇷",
@@ -1487,7 +1443,7 @@
           "url": "acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8",
           "lite": false,
           "epgfile": "epg_ripper_FR1.xml.gz",
-          "epgId": "bein_sport_3.fr"
+          "epgId": "beIN.SPORTS.3.fr"
         },
         {
           "name": "TNT Sports 1 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1495,7 +1451,7 @@
           "url": "acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "tnt_sports_1.uk"
+          "epgId": "TNT.Sports.1.HD.uk"
         },
         {
           "name": "TNT Sports 2 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1503,7 +1459,7 @@
           "url": "acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "tnt_sports_2.uk"
+          "epgId": "TNT.Sports.2.HD.uk"
         },
         {
           "name": "TNT Sports 3 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1511,7 +1467,7 @@
           "url": "acestream://5f966c123759de46dff29c379266b7a403452033",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "tnt_sports_3.uk"
+          "epgId": "TNT.Sports.3.HD.uk"
         },
         {
           "name": "TNT Sports 4 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1519,7 +1475,7 @@
           "url": "acestream://fc5089d8e1519872fdf951779ccbca913acc9bce",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "tnt_sports_4.uk"
+          "epgId": "TNT.Sports.4.HD.uk"
         },
         {
           "name": "Dazn 1 🇩🇪",
@@ -1527,7 +1483,7 @@
           "url": "acestream://897e73c9d578848f596585314ecb9ae067c0e229",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "dazn_1.de"
+          "epgId": "DAZN.1.de"
         },
         {
           "name": "Dazn 2 🇩🇪",
@@ -1535,7 +1491,7 @@
           "url": "acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "dazn_2.de"
+          "epgId": "DAZN.2.de"
         },
         {
           "name": "Canal+ Sport 1 🇵🇱",
@@ -1566,7 +1522,7 @@
           "image": "https://thumb.canalplus.pro/http/unsafe/414x/smart/creativemedia-image.canalplus.pro/content/0001/06/881ccf4c15aa34a29e3874cb6b26725b57d32f3e.png",
           "url": "acestream://04448c3ca0b7518819491e468adbabc8a2551bd7",
           "lite": false,
-          "epgfile": "epg_ripper_Pl1.xml.gz",
+          "epgfile": "epg_ripper_PL1.xml.gz",
           "epgId": "CANAL+.Sport.4.HD.pl"
         },
         {
@@ -1575,7 +1531,7 @@
           "url": "acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "eleven_1.pl"
+          "epgId": "Eleven.Sports.1.HD.pl"
         },
         {
           "name": "Eleven 1 4K 🇵🇱",
@@ -1583,7 +1539,7 @@
           "url": "acestream://7ac2d74ef6df9d15012992d7e0e635a95f58c652",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "eleven_1_4k.pl"
+          "epgId": "Eleven.Sports.1.4K.pl"
         },
         {
           "name": "Eleven 2 🇵🇱",
@@ -1591,31 +1547,31 @@
           "url": "acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "eleven_2.pl"
+          "epgId": "Eleven.Sports.2.HD.pl"
         },
         {
           "name": "SKY Sport Aus 1 🇦🇹",
           "image": "https://fussball.hatcoach.org/sender/sky-sport-austria.png",
           "url": "acestream://eec3f8107e008cec3679f76e078deeefd1348a3e",
           "lite": false,
-          "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "sky_sport_aus_1.at"
+          "epgfile": "epg_ripper_DE1.xml.gz",
+          "epgId": "Sky.Sport.Austria.1.HD.de"
         },
         {
           "name": "SKY Sport Aus 2 🇦🇹",
           "image": "https://fussball.hatcoach.org/sender/sky-sport-austria.png",
           "url": "acestream://ce4ae0c3491acd4272340029139ba25642e2516b",
           "lite": false,
-          "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "sky_sport_aus_2.at"
+          "epgfile": "epg_ripper_DE1.xml.gz",
+          "epgId": "Sky.Sport.Austria.2.HD.de"
         },
         {
           "name": "SKY Sport Aus 3 🇦🇹",
           "image": "https://fussball.hatcoach.org/sender/sky-sport-austria.png",
           "url": "acestream://a435581e6cba56972e48cf4519d1b2af735eec2f",
           "lite": false,
-          "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "sky_sport_aus_3.at"
+          "epgfile": "epg_ripper_DE1.xml.gz",
+          "epgId": "Sky.Sport.Austria.3.HD.de"
         },
         {
           "name": "Premier Sports 1 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1623,7 +1579,7 @@
           "url": "acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "premier_sports_1.uk"
+          "epgId": "Premier.Sports.1.HD.uk"
         },
         {
           "name": "Premier Sports 2 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1631,7 +1587,7 @@
           "url": "acestream://4903ca695edb64bc72ae29eb85a5333ba0139537",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "premier_sports_2.uk"
+          "epgId": "Premier.Sports.2.HD.uk"
         },
         {
           "name": "SkySports Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -1639,7 +1595,7 @@
           "url": "acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": ""
+          "epgId": "SkySp.PL.HD.uk"
         },
         {
           "name": "Ziggo Sports 🇳🇱",
@@ -1647,7 +1603,7 @@
           "url": "acestream://fcd7621df513f600652b4813d5d8fd1daed60058",
           "lite": false,
           "epgfile": "epg_ripper_NL1.xml.gz",
-          "epgId": "ziggo_sports.nl"
+          "epgId": "Ziggo.Sport.1.nl"
         },
         {
           "name": "Ziggo Sports 2 🇳🇱",
@@ -1655,47 +1611,41 @@
           "url": "acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027",
           "lite": false,
           "epgfile": "epg_ripper_NL1.xml.gz",
-          "epgId": "ziggo_sports_2.nl"
+          "epgId": "Ziggo.Sport.2.nl"
         },
         {
           "name": "Setanta Sports 1 🇪🇺",
           "image": "https://setantasports.com/wp-content/uploads/2025/03/logoyosat.png",
           "url": "acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
           "lite": false,
-          "epgfile": "epg_ripper_EU1.xml.gz",
-          "epgId": "setanta_sports_1.eu"
+          "epgfile": "epg_ripper_LV1.xml.gz",
+          "epgId": "Setanta.Sports.1.HD.lv"
         },
         {
           "name": "Setanta Sports 2 🇪🇺",
           "image": "https://setantasports.com/wp-content/uploads/2025/03/logoyosat.png",
           "url": "acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c",
           "lite": false,
-          "epgfile": "epg_ripper_EU1.xml.gz",
-          "epgId": "setanta_sports_2.eu"
+          "epgfile": "epg_ripper_LV1.xml.gz",
+          "epgId": "Setanta.Sports.2.HD.lv"
         },
         {
           "name": "Match! Football 1 🇷🇺",
           "image": "https://head-media.ru/wp-content/uploads/2020/09/match-747x621.jpg",
           "url": "acestream://b28db77c5084da7993395d77df96c30bb134f0a9",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "match_football_1.ru"
+          "lite": false
         },
         {
           "name": "Match! Football 2 🇷🇺",
           "image": "https://head-media.ru/wp-content/uploads/2020/09/match-747x621.jpg",
           "url": "acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "match_football_2.ru"
+          "lite": false
         },
         {
           "name": "Match! Football 3 🇷🇺",
           "image": "https://head-media.ru/wp-content/uploads/2020/09/match-747x621.jpg",
           "url": "acestream://b6baa046075d82da300fc1b16de96067a8b9540e",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "match_football_3.ru"
+          "lite": false
         },
         {
           "name": "Nova Sport 3 🇨🇿",
@@ -1703,7 +1653,7 @@
           "url": "acestream://2857b4180b06927798ce3f7acca685ca381c04f5",
           "lite": false,
           "epgfile": "epg_ripper_CZ1.xml.gz",
-          "epgId": "nova_sport_3.cz"
+          "epgId": "Nova.Sport.3.cz"
         },
         {
           "name": "Nova Sport 4 🇨🇿",
@@ -1711,15 +1661,13 @@
           "url": "acestream://1408de419b1abeac470094e284a07c3512342d69",
           "lite": false,
           "epgfile": "epg_ripper_CZ1.xml.gz",
-          "epgId": "nova_sport_4.cz"
+          "epgId": "Nova.Sport.4.cz"
         },
         {
           "name": "Sport 4 🇮🇱",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/pdf6941640101453.png",
           "url": "acestream://440265fecde5d316e06fea019775208cf4c3feec",
-          "lite": false,
-          "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "lite": false
         },
         {
           "name": "Sport 5 🇮🇱",
@@ -1727,23 +1675,19 @@
           "url": "acestream://df6a549d5defc547f34eb52c114ff08d8332fe13",
           "lite": false,
           "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "epgId": "5SPORT.HD.il"
         },
         {
           "name": "Spor Smart 1 🇹🇷",
           "image": "https://assets.goal.com/images/v3/bltf1f8226450db8146/cdff15ec63b6dc4ac3eef7c51433d3f87e3afe83.jpg",
           "url": "acestream://9bc4c83abc04cb94a885e9de9a88aef98285d564",
-          "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "spor_smart_1.tr"
+          "lite": false
         },
         {
           "name": "Spor Smart 2 🇹🇷",
           "image": "https://assets.goal.com/images/v3/bltf1f8226450db8146/cdff15ec63b6dc4ac3eef7c51433d3f87e3afe83.jpg",
           "url": "acestream://d634b448b68285e3fc175ac148c479d130fe4d4d",
-          "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "spor_smart_1.tr"
+          "lite": false
         },
         {
           "name": "beIN Sport 1 🇹🇷",
@@ -1751,7 +1695,7 @@
           "url": "acestream://118416583faa3fb4f03800173429b6b844b43a52",
           "lite": false,
           "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "bein_sport_1.tr"
+          "epgId": "beIN.SPORTS.1.tr"
         },
         {
           "name": "beIN Sport 2 🇹🇷",
@@ -1759,7 +1703,7 @@
           "url": "acestream://48bee10b883f17c7186d60f1e8022dca0ba41a05",
           "lite": false,
           "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "bein_sport_2.tr"
+          "epgId": "beIN.SPORTS.2.tr"
         },
         {
           "name": "beIN Sport 3 🇹🇷",
@@ -1767,7 +1711,7 @@
           "url": "acestream://ed81c333815247536edfcdb2755147e8c4144d62",
           "lite": false,
           "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "bein_sport_3.tr"
+          "epgId": "beIN.SPORTS.3.tr"
         },
         {
           "name": "beIN Sport 4 🇹🇷",
@@ -1775,7 +1719,7 @@
           "url": "acestream://7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
           "lite": false,
           "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "bein_sport_4.tr"
+          "epgId": "beIN.SPORTS.4.tr"
         },
         {
           "name": "TRT1 🇹🇷",
@@ -1792,7 +1736,7 @@
           "url": "acestream://6c5e9bcc44d40423acfa5870a173c98213754af7",
           "lite": false,
           "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "TRT.1.HD.tr",
+          "epgId": "TRT.SPOR.HD.tr",
           "epghora": 1
         },
         {
@@ -1800,8 +1744,8 @@
           "image": "https://static.bianet.org/system/uploads/1/articles/spot_image/000/121/126/original/trt_gr.jpg",
           "url": "acestream://8385188c9ae78dd8efd80ac061eb863d264d8f4f",
           "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "TRT.1.HD.tr",
+          "epgfile": "epg_ripper_TR3.xml.gz",
+          "epgId": "TRT.SPOR.YILDIZ.tr",
           "epghora": 1
         },
         {
@@ -1809,25 +1753,21 @@
           "image": "https://www.itelka.sk/wp-content/uploads/2023/05/joj-sport.png",
           "url": "acestream://c4b4277061b1d2db78b6c6bb0713ca89dbed77a6",
           "lite": false,
-          "epgfile": "epg_ripper_TR1.xml.gz",
-          "epgId": "",
+          "epgfile": "epg_ripper_SK1.xml.gz",
+          "epgId": "JOJ.ŠPORT.HD.sk",
           "epghora": 1
         },
         {
           "name": "Belarus 5 🇧🇾",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/iq25nh1627494674.png",
           "url": "acestream://3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
-          "lite": false,
-          "epgfile": "epg_ripper_BY1.xml.gz",
-          "epgId": "belarus_5.by"
+          "lite": false
         },
         {
           "name": "Belarus 5 HD 🇧🇾",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/iq25nh1627494674.png",
           "url": "acestream://9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
-          "lite": false,
-          "epgfile": "epg_ripper_BY1.xml.gz",
-          "epgId": "belarus_5_hd.by"
+          "lite": false
         },
         {
           "name": "Nova Sport 1 🇨🇿",
@@ -1835,7 +1775,7 @@
           "url": "acestream://ebecf3cf1ff78961601f6f0d1764314a78d420ae",
           "lite": false,
           "epgfile": "epg_ripper_CZ1.xml.gz",
-          "epgId": "nova_sport_1.cz"
+          "epgId": "Nova.Sport.1.cz"
         },
         {
           "name": "CT Sport 🇨🇿",
@@ -1843,71 +1783,55 @@
           "url": "acestream://a0c58fd62867f9fe02b94826fca172ef26bea9cc",
           "lite": false,
           "epgfile": "epg_ripper_CZ1.xml.gz",
-          "epgId": "ÄŒT.sport.cz"
+          "epgId": "ČT.sport.cz"
         },
         {
           "name": "Magenta Sport 1 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://501141c649a2b78c4965cbf3257224181cc55072",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_1.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 2 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_2.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 3 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_3.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 4 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://1fb794b1503c5955b75ea0106ee6360b80d78849",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 5 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://428b92f3c71cd3cbf66ef6193808b39d16a52730",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 6 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://14317c55fadc80ef2b7fb42b3d53e8ccb3b52cd8",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         },
         {
           "name": "Magenta Sport 7 🇩🇪",
           "image": "https://m.media-amazon.com/images/I/61pAdLCxz7L.png",
           "url": "acestream://ac839cda9709255c21a98af455731f037e77a9e4",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "magenta_sport_4.de"
+          "lite": false
         },
         {
           "name": "RTL+ Sport 🇩🇪",
           "image": "https://www.horizont.at/news/media/8/RTL-plus-74409.jpeg",
           "url": "acestream://a7319ebd54cb1db9a9db1574929ca8d305a323d3",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "rtl_sport.de"
+          "lite": false
         },
         {
           "name": "Sport Digital 🇩🇪",
@@ -1915,7 +1839,7 @@
           "url": "acestream://5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "sport_digital.de"
+          "epgId": "sportdigital.Fussball.de"
         },
         {
           "name": "ORF Sport 1 🇦🇹",
@@ -1923,7 +1847,7 @@
           "url": "acestream://0dfa37340ca0300a41f7a78bd3a0f024c3296974",
           "lite": false,
           "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "orf_sport_1.at"
+          "epgId": "ORF.SPORT1+.at"
         },
         {
           "name": "TVP Sport 🇵🇱",
@@ -1931,7 +1855,7 @@
           "url": "acestream://d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "tvp_sport.pl"
+          "epgId": "TVP.Sport.HD.pl"
         },
         {
           "name": "Servus TV 🇦🇹",
@@ -1939,7 +1863,7 @@
           "url": "acestream://988f4d88d74ec0d2b3584f6c7e067fcbdb501115",
           "lite": false,
           "epgfile": "epg_ripper_AT1.xml.gz",
-          "epgId": "servus_tv.at"
+          "epgId": "SERVUS.TV.at"
         },
         {
           "name": "Polsat Sport 1 🇵🇱",
@@ -1947,23 +1871,19 @@
           "url": "acestream://92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "polsat_sport_1.pl"
+          "epgId": "Polsat.Sport.HD.pl"
         },
         {
           "name": "TV Start 🇷🇺",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/vocmrg1643137294.png",
           "url": "acestream://4b129146077c1e357e4ab341448b9fb629f939dc",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "tv_start.ru"
+          "lite": false
         },
         {
           "name": "Mir Basketbola 🇷🇺",
           "image": "https://www.cableman.ru/sites/default/files/mir_basketbola.png",
           "url": "acestream://c4acde347445b0a07a9e8695b4254bee2b2df570",
-          "lite": false,
-          "epgfile": "epg_ripper_RU1.xml.gz",
-          "epgId": "mir_basketbola.ru"
+          "lite": false
         },
         {
           "name": "Sport Klub 🇵🇱",
@@ -1971,39 +1891,31 @@
           "url": "acestream://35575a31d76f6c5f5e9e6364dacfdeca3b85f2ee",
           "lite": false,
           "epgfile": "epg_ripper_PL1.xml.gz",
-          "epgId": "sport_klub.pl"
+          "epgId": "Sportklub.HD.pl"
         },
         {
           "name": "Sport 1 🇮🇱",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/irxvmy1627494303.png",
           "url": "acestream://188ae96292ab09ddffa1adf649606cadc77a1c76",
-          "lite": false,
-          "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "lite": false
         },
         {
           "name": "Sport 2 🇮🇱",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/irxvmy1627494303.png",
           "url": "acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027",
-          "lite": false,
-          "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "lite": false
         },
         {
           "name": "Sport 3 🇮🇱",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/irxvmy1627494303.png",
           "url": "acestream://e4fe8f324753ec40b2d3a238a64febd68c87cb0a",
-          "lite": false,
-          "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "lite": false
         },
         {
           "name": "Sport 4 🇮🇱",
           "image": "https://r2.thesportsdb.com/images/media/channel/logo/irxvmy1627494303.png",
           "url": "acestream://440265fecde5d316e06fea019775208cf4c3feec",
-          "lite": false,
-          "epgfile": "epg_ripper_IL1.xml.gz",
-          "epgId": "sport_5.il"
+          "lite": false
         },
         {
           "name": "Sky Sports Main Event 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -2011,7 +1923,7 @@
           "url": "acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "sky_sports_main_event.uk"
+          "epgId": "SkySpMainEvHD.uk"
         },
         {
           "name": "Sky Sports Football 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -2019,7 +1931,7 @@
           "url": "acestream://8dbe2d515e9131fa311353537736f8c94be9b26d",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "sky_sports_football.uk"
+          "epgId": "Sky.Sports.Football.HD.uk"
         },
         {
           "name": "Sky Sports+ 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -2027,7 +1939,7 @@
           "url": "acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c",
           "lite": false,
           "epgfile": "epg_ripper_UK1.xml.gz",
-          "epgId": "sky_sports_plus.uk"
+          "epgId": "SkySp+HD.uk"
         },
         {
           "name": "Sky Sport F1 🇩🇪",
@@ -2035,7 +1947,7 @@
           "url": "acestream://b04372b9543d763bd2dbd2a1842d9723fd080076",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "sky_sport_f1.de"
+          "epgId": "Sky.Sport.F1.de"
         },
         {
           "name": "Sky Sport 1 🇩🇪",
@@ -2043,7 +1955,7 @@
           "url": "acestream://7c12288663069a12aff58f3f62e8ea47ab78c65d",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "sky_sport_1.de"
+          "epgId": "Sky.Sport.1.de"
         },
         {
           "name": "Sky Sport 2 🇩🇪",
@@ -2051,7 +1963,7 @@
           "url": "acestream://fc9f1f580da8f641a5991d44b399982a3a069f69",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "sky_sport_2.de"
+          "epgId": "Sky.Sport.2.de"
         },
         {
           "name": "NBA TV 🇺🇸",
@@ -2059,7 +1971,7 @@
           "url": "acestream://e72d03fb9694164317260f684470be9ab781ed95",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "nba_tv.us"
+          "epgId": "NBA.TV.HD.us2"
         },
         {
           "name": "ESPN 1 🇺🇸",
@@ -2067,7 +1979,7 @@
           "url": "acestream://4b4907de51ec11087d4bed5876f2a0c68264f442",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "espn_1.us"
+          "epgId": "ESPN.HD.us2"
         },
         {
           "name": "ESPN 2 🇺🇸",
@@ -2075,31 +1987,31 @@
           "url": "acestream://664eb5fe460b96941aed633959a845b185cd8394",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "espn_2.us"
+          "epgId": "ESPN2.HD.us2"
         },
         {
           "name": "ESPN 1 🇧🇪",
           "image": "https://i.postimg.cc/nz7j2PpQ/espn-logo.png",
           "url": "acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
           "lite": false,
-          "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "espn_1.us"
+          "epgfile": "epg_ripper_NL1.xml.gz",
+          "epgId": "ESPN.nl"
         },
         {
           "name": "ESPN 2 🇧🇪",
           "image": "https://i.postimg.cc/nz7j2PpQ/espn-logo.png",
           "url": "acestream://3e0ba6867173f345d482d80c771f1a5dc3b37e63",
           "lite": false,
-          "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "espn_1.us"
+          "epgfile": "epg_ripper_NL1.xml.gz",
+          "epgId": "ESPN.2.nl"
         },
         {
           "name": "ESPN 4 🇧🇪",
           "image": "https://i.postimg.cc/nz7j2PpQ/espn-logo.png",
           "url": "acestream://5f9b19c57195cc28ab81e0ec8cad03b55118687a",
           "lite": false,
-          "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "espn_1.us"
+          "epgfile": "epg_ripper_NL1.xml.gz",
+          "epgId": "ESPN.4.nl"
         },
         {
           "name": "FOX SPORTS 1 🇺🇸",
@@ -2107,7 +2019,7 @@
           "url": "acestream://c9c062941fbecb16ce29437f346ea7177d720898",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "fox_sports_1.us"
+          "epgId": "FS1.Fox.Sports.1.HD.us2"
         },
         {
           "name": "FOX SPORTS 2 🇺🇸",
@@ -2115,15 +2027,13 @@
           "url": "acestream://cba8d369eac629b577750edb90370cd1c5fb03b7",
           "lite": false,
           "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "fox_sports_2.us"
+          "epgId": "FS2.Fox.Sports.2.HD.us2"
         },
         {
           "name": "BeIN Extra Ñ 🇺🇸",
           "image": "https://images.pluto.tv/channels/60492fdd9989d30007ccd30a/thumbnail.jpg",
           "url": "acestream://92a7dcc55392efc6dd5d012c4ff3878891eb6a6e",
-          "lite": false,
-          "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "bein_extra_ny.us"
+          "lite": false
         },
         {
           "name": "Eurosport 1 🇩🇪",
@@ -2131,7 +2041,7 @@
           "url": "acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "eurosport_1.de"
+          "epgId": "Eurosport.1.de"
         },
         {
           "name": "Eurosport 2 🇩🇪",
@@ -2139,7 +2049,7 @@
           "url": "acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "eurosport_2.de"
+          "epgId": "Eurosport.2.de"
         },
         {
           "name": "Eurosport 2 🇷🇺",
@@ -2147,23 +2057,19 @@
           "url": "acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0",
           "lite": false,
           "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "eurosport_2.de"
+          "epgId": "Eurosport.2.de"
         },
         {
           "name": "Eurosport 360 1 🇩🇪",
           "image": "https://i.postimg.cc/bYQGz5Xh/Euro-360.png",
           "url": "acestream://22df9a5fae8cae52fec925c2bb44b74f96a4200c",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "eurosport_360_1.de"
+          "lite": false
         },
         {
           "name": "Eurosport 360 2 🇩🇪",
           "image": "https://i.postimg.cc/bYQGz5Xh/Euro-360.png",
           "url": "acestream://57f95543ac41656d473b1a27123fc413388a728c",
-          "lite": false,
-          "epgfile": "epg_ripper_DE1.xml.gz",
-          "epgId": "eurosport_360_2.de"
+          "lite": false
         },
         {
           "name": "NBA LeaguePass 🇺🇸",
@@ -2201,17 +2107,15 @@
           "name": "UFC FightPass",
           "image": "https://i0.wp.com/fightrecord.co.uk/wp-content/uploads/2020/12/ufc-fight-pass-lion-fight-muay-thai.jpg",
           "url": "acestream://49b734a5a3365674480089264be00ae28fabb640",
-          "lite": false,
-          "epgfile": "epg_ripper_US2.xml.gz",
-          "epgId": "ufc_fightpass.us"
+          "lite": false
         },
         {
           "name": "Red Bull TV",
           "image": "https://i.postimg.cc/fThn7HgB/Redbull.png",
           "url": "acestream://647d19df70ee35100d0e95bc62ddebeebec1fabb",
           "lite": false,
-          "epgfile": "epg_ripper_INT1.xml.gz",
-          "epgId": "red_bull_tv.int"
+          "epgfile": "epg_ripper_CZ1.xml.gz",
+          "epgId": "Red.Bull.TV.cz"
         }
       ]
     },
@@ -2223,9 +2127,7 @@
           "name": "TDT",
           "image": "https://www.channelpartner.es/wp-content/uploads/2010/03/14788_64.jpg.webp",
           "url": "https://www.tdtchannels.com/lists/tv.m3u8",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_1.es"
+          "lite": true
         },
         {
           "name": "TV3",
@@ -2241,7 +2143,7 @@
           "url": "https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "TV3.CAT.es"
+          "epgId": "Esport.3.es"
         },
         {
           "name": "Teledeporte",
@@ -2264,8 +2166,6 @@
           "image": "https://www.vectorlogo.es/wp-content/uploads/2016/02/logo-vector-rac1.jpg",
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
@@ -2273,8 +2173,6 @@
           "image": "https://www.vectorlogo.es/wp-content/uploads/2016/02/logo-vector-rac1.jpg",
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
@@ -2282,8 +2180,6 @@
           "image": "https://static.wikia.nocookie.net/logopedia/images/5/5e/Catradio_logo1993.png/revision/latest?cb=20170918201205",
           "url": "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/master.m3u8",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
@@ -2291,8 +2187,6 @@
           "image": "https://static.wikia.nocookie.net/logopedia/images/5/5e/Catradio_logo1993.png/revision/latest?cb=20170918201205",
           "url": "https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
@@ -2300,57 +2194,43 @@
           "image": "https://ik.imagekit.io/7ftrkrun31/enacast/logos/2018/09/03/LOGO_1400X1400.png?tr=w-1024",
           "url": "http://streaming.enantena.com:8000/radiob128.mp3",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_2.es",
           "audiovideo": true
         },
         {
           "name": "Kiss FM",
           "image": "https://myradioonline.es/public/uploads/radio_img/kiss-fm/play_250_250.webp",
           "url": "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": true
         },
         {
           "name": "Flaix FM",
           "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Ocu2Pi-HhxqTYr0l9ecY1JCB3rFuT-jWXnuF58gldg&s=10",
           "url": "https://stream.flaixfm.cat/icecast",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": false
         },
         {
           "name": "Flaixbac",
           "image": "https://s3.eu-west-3.amazonaws.com/test-flaix/public/original/1661755908507-flaixbactemporada.jpeg",
           "url": "https://stream.flaixbac.cat/icecast",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": false
         },
         {
           "name": "iCAT",
           "image": "https://www.radiocalellatv.cat/wp-content/uploads/2015/06/icat1.jpg",
           "url": "https://directes-radio-int.3catdirectes.cat/live-content/icat-hls/master.m3u8",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": false
         },
         {
           "name": "Los40 Catalunya",
           "image": "https://brandemia.org/sites/default/files/sites/default/files/logs40_logo_antes.jpg",
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT.mp3",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": false
         },
         {
           "name": "Cadena Ser",
           "image": "https://static.mytuner.mobi/media/tvos_radios/e6xdJAvSZu.png",
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
@@ -2358,8 +2238,6 @@
           "image": "https://static.mytuner.mobi/media/tvos_radios/e6xdJAvSZu.png",
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CAT.mp3",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
@@ -2367,17 +2245,13 @@
           "image": "https://static.mytuner.mobi/media/tvos_radios/076/radio-marca.60356e7b.png",
           "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL.mp3",
           "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es",
           "audiovideo": true
         },
         {
           "name": "Radio Marca Barcelona",
           "image": "https://static.mytuner.mobi/media/tvos_radios/076/radio-marca.60356e7b.png",
           "url": "https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": false
         }
       ]
     },
@@ -2389,25 +2263,19 @@
           "name": "Esdeveniment1",
           "image": "https://i.postimg.cc/tCRvC0fM/esdv1.png",
           "url": "http://xesc.top:8000/file/Barcelona5RealMadrid0[2010].avi",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_1.es"
+          "lite": false
         },
         {
           "name": "Esdeveniment2",
           "image": "https://i.postimg.cc/y8tLPDNM/esdv2.png",
           "url": "http://xesc.top:8000/file/SupercopaRealMadrid-Barcelona(2024).mp4",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_2.es"
+          "lite": false
         },
         {
           "name": "Esdeveniment3",
           "image": "https://i.postimg.cc/xTdgVvNr/esdv3.png",
           "url": "acestream://2cfe7b466fd2cf101fb711793beeb9f55ec50ce4",
-          "lite": false,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "esdeveniment_3.es"
+          "lite": false
         }
       ]
     }
