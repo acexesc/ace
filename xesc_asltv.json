@@ -112,6 +112,11 @@
         },
         {
           "name": "M+ LaLiga",
+          "url": "acestream://cb2d111a304bb5a1b9770e9f331148155045717d",
+          "lite": false
+        },
+        {
+          "name": "M+ LaLiga",
           "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
           "lite": false
         },
