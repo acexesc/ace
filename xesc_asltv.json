@@ -8,9 +8,7 @@
   "appUpdate": {
     "url": "http://xesc.top:8000/file/ASLTV.apk",
     "version": "1.4.0",
-    "description": "- Memòria de la configuració d'àudio de cada canal.
-- Reproducció d'àudio de retransmissions en directe de YouTube.
-- Suport per a delay negatiu de l'àudio."
+    "description": "- Memòria de la configuració d'àudio de cada canal.\n- Reproducció d'àudio de retransmissions en directe de YouTube.\n- Suport per a delay negatiu de l'àudio."
   },
   "bannerImage": "http://xesc.top:8081/thmb/banner.png",
   "groups": [
@@ -105,6 +103,11 @@
         {
           "name": "M+ LaLiga",
           "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+          "lite": false
+        },
+        {
+          "name": "M+ LaLiga",
+          "url": "acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983",
           "lite": false
         },
         {
@@ -2280,56 +2283,6 @@
       ]
     }
   ],
-  "youtubeRadios": [
-   {
-      "id": "youtube_jijantes",
-      "name": "Jijantes",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@GerardRomerotv",
-      "enabled": true,
-      "audioOnly": true
-    },
- {
-      "id": "youtube_chiringuito",
-      "name": "Chiringuito",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@ChiringuitoTvInside",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_soymotor",
-      "name": "SoyMotor F1",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@SoyMotor",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_pickandroll",
-      "name": "Pick&Roll Bàsquet",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@PickandRollTV",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_neumatico",
-      "name": "Neumático Inter MotoGP",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@NeumaticoIntermedioNI",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_fransantaclara",
-      "name": "Fransantaclara MotoGP",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@fransantaclara",
-      "enabled": true,
-      "audioOnly": true
-    }
-  ],
   "apks": [
     {
       "name": "AceServe Firestick",
@@ -2387,7 +2340,7 @@
       "description": "ASLTV nova versió",
       "image": "http://xesc.top:8081/thmb/logo2.png"
     },
-{
+    {
       "name": "ASLTV Beta",
       "url": "http://xesc.top:8000/file/ASLTV_beta.apk",
       "armv": 8,
