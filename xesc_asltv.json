@@ -310,6 +310,11 @@
         },
         {
           "name": "M+ Champions 1",
+          "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
+          "lite": false
+        },
+        {
+          "name": "M+ Champions 1",
           "url": "acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5",
           "lite": false
         },
@@ -331,11 +336,6 @@
         {
           "name": "M+ Champions 1",
           "url": "acestream://f65cb972f42c09fa89fb3eb6c3a11a8cfb339d41",
-          "lite": false
-        },
-        {
-          "name": "M+ Champions 1",
-          "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
           "lite": false
         },
         {
