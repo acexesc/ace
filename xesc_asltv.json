@@ -303,15 +303,10 @@
         {
           "name": "M+ Champions 1",
           "image": "http://xesc.top:8081/thmb/chamions1.png",
-          "url": "acestream://fa931cbc87dc9d66fdd30a9644e054b403960056",
+          "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
           "epgId": "Movistar.Liga.de.Campeones.es"
-        },
-        {
-          "name": "M+ Champions 1",
-          "url": "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5",
-          "lite": false
         },
         {
           "name": "M+ Champions 1",
