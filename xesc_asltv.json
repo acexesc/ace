@@ -2402,7 +2402,7 @@
     },
     {
       "name": "ASLTV Beta",
-      "url": "http://xesc.top:8000/file/ASLTV_beta.apk",
+      "url": "https://github.com/xescEOL/ASLTV/releases/download/v1.6.5/ASLTV-1.6.5.apk",
       "armv": 8,
       "version": "1.4.0",
       "description": "ASLTV nova versió - En proves",
