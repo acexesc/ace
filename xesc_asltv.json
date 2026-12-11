@@ -674,40 +674,10 @@
         {
           "name": "M+ Plus",
           "image": "https://i.postimg.cc/FRkzqyqM/Logo-Movistar-Plus.png",
-          "url": "acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb",
+          "url": "acestream://fa931cbc87dc9d66fdd30a9644e054b403960056",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
           "epgId": "Movistar.Plus+.es"
-        },
-        {
-          "name": "M+ Plus",
-          "url": "acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78",
-          "lite": false
-        },
-        {
-          "name": "M+ Plus",
-          "url": "acestream://d23497596720b47b096ec0f850d6d26a19d1a336",
-          "lite": false
-        },
-        {
-          "name": "M+ Plus",
-          "url": "acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70",
-          "lite": false
-        },
-        {
-          "name": "M+ Plus",
-          "url": "acestream://b6ffbbc72a5b6b579faf79ebac229af7a25b933b",
-          "lite": false
-        },
-        {
-          "name": "M+ Plus",
-          "url": "acestream://c1b7f54af0de256d1ac0fcac4c130e62660089f4",
-          "lite": false
-        },
-        {
-          "name": "M+ Plus",
-          "url": "acestream://fa931cbc87dc9d66fdd30a9644e054b403960056",
-          "lite": false
         },
         {
           "name": "M+ Accion",
@@ -1096,8 +1066,18 @@
         {
           "name": "Dazn ACB 1",
           "image": "https://i0.wp.com/jungle-team.com/wp-content/uploads/2025/12/baloncesto.png",
-          "url": "acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9",
+          "url": "acestream://c6cc8cba09cf8aa2d5938320a1ebcfd89ac22d47",
           "lite": true
+        },
+        {
+          "name": "Dazn ACB 1",
+          "url": "acestream://0f8c227759c6b28bc02c9d9166c3f120be79020f",
+          "lite": false
+        },
+        {
+          "name": "Dazn ACB 1",
+          "url": "acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9",
+          "lite": false
         },
         {
           "name": "Dazn ACB 1",
@@ -1117,8 +1097,13 @@
         {
           "name": "Dazn ACB 2",
           "image": "https://i0.wp.com/jungle-team.com/wp-content/uploads/2025/12/baloncesto.png",
-          "url": "acestream://fc912a111ea5a88e02b858b5014d2358b11c84ac",
+          "url": "acestream://5ebe8c2bc85fb9c555403031b7af759b05aa4087",
           "lite": true
+        },
+        {
+          "name": "Dazn ACB 2",
+          "url": "acestream://fc912a111ea5a88e02b858b5014d2358b11c84ac",
+          "lite": false
         },
         {
           "name": "Dazn ACB 2",
@@ -2291,56 +2276,6 @@
           "lite": false
         }
       ]
-    }
-  ],
-  "youtubeRadios": [
-   {
-      "id": "youtube_jijantes",
-      "name": "Jijantes",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@GerardRomerotv",
-      "enabled": true,
-      "audioOnly": true
-    },
- {
-      "id": "youtube_chiringuito",
-      "name": "Chiringuito",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@ChiringuitoTvInside",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_soymotor",
-      "name": "SoyMotor F1",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@SoyMotor",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_pickandroll",
-      "name": "Pick&Roll Bàsquet",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@PickandRollTV",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_neumatico",
-      "name": "Neumático Inter MotoGP",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@NeumaticoIntermedioNI",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_fransantaclara",
-      "name": "Fransantaclara MotoGP",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@fransantaclara",
-      "enabled": true,
-      "audioOnly": true
     }
   ],
   "apks": [
