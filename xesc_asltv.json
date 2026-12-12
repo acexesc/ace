@@ -18,22 +18,15 @@
       "stations": [
         {
           "name": "DAZN LaLiga",
-          "url": "acestream://e1660a2cda28e47e48e876f47560a12f41c3beed",
-          "lite": false
+          "image": "http://xesc.top:8081/thmb/daznlaliga1.png",
+          "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
+          "lite": true,
+          "epgfile": "epg_ripper_ES1.xml.gz",
+          "epgId": "DAZN.LaLiga.es"
         },
         {
           "name": "DAZN LaLiga",
           "url": "acestream://edb799b99bc8a970d9347a48e66590059b50a18a",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://888a259c9806b9130bdaf704f1d3b2d137c0e99b",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://6b6da9855c5d4c090a5bf5eca3c55f4f3da451f5",
           "lite": false
         },
         {
@@ -43,65 +36,7 @@
         },
         {
           "name": "DAZN LaLiga",
-          "image": "http://xesc.top:8081/thmb/daznlaliga1.png",
-          "url": "acestream://f43ef903dc750610978b47df47a0cb389413fe61",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "DAZN.LaLiga.es"
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
           "url": "acestream://cc108ae39f92c48f6c946763047bd1c9b7b7d889",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://d1596a3988b84a4d2711fd380eb8a53256ad74ae",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://71cb5e2567a8b39f5bdc4fa791992781b052f0bc",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://19f28f60c908f987b1a03da078e63320d7bf29e8",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://8a25653a2f774f4ae1062d38a30dcd714d304a3a",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga",
-          "url": "acestream://e2b8a4aba2f4ea3dd68992fcdb65c9e62d910b05",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga 2",
-          "url": "acestream://62b8ef3fae89fbd7fe0b83955e491467bbed4066",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga 2",
-          "url": "acestream://1ae4fe57c086d985bf2a6f04d5f485b278edee9a",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga 2",
-          "url": "acestream://1a3cdaede8067701ef0ced9b09112f72d8e1ba82",
-          "lite": false
-        },
-        {
-          "name": "DAZN LaLiga 2",
-          "url": "acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8",
           "lite": false
         },
         {
@@ -139,17 +74,15 @@
         },
         {
           "name": "M+ LaLiga",
-          "url": "acestream://7edf0f41f687da726d45d5b08f1bf670f18f5063",
-          "lite": false
+          "image": "http://xesc.top:8081/thmb/mlaliga1.png",
+          "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+          "lite": true,
+          "epgfile": "epg_ripper_ES1.xml.gz",
+          "epgId": "M+.LALIGA.TV.es"
         },
         {
           "name": "M+ LaLiga",
-          "url": "acestream://c1445e7e0ca9f1e59e7b57a9ce4b21ee5769cf60",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://e8f4f54350dcb173f01140295230bc24472718ea",
+          "url": "acestream://cd2a4796a4bf76bb8b61dd4eddc63eb7395e218b",
           "lite": false
         },
         {
@@ -159,30 +92,12 @@
         },
         {
           "name": "M+ LaLiga",
-          "url": "acestream://cd2a4796a4bf76bb8b61dd4eddc63eb7395e218b",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://f896237afb70f83ac1f0ca64b538aa1c0c1f9718",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://a4fe8090a393f0c441d252bdabbddffeb5d0d326",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "image": "http://xesc.top:8081/thmb/mlaliga1.png",
-          "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "M+.LALIGA.TV.es"
-        },
-        {
-          "name": "M+ LaLiga",
           "url": "acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e",
+          "lite": false
+        },
+        {
+          "name": "M+ LaLiga",
+          "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
           "lite": false
         },
         {
@@ -192,32 +107,12 @@
         },
         {
           "name": "M+ LaLiga",
-          "url": "acestream://cb2d111a304bb5a1b9770e9f331148155045717d",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://1c00e6a5404f84e9bd22aa9d8f09e96ffa4ab319",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://3d4c3b9d44af0658a9ec6b29c92033f732b65422",
+          "url": "acestream://a4fe8090a393f0c441d252bdabbddffeb5d0d326",
           "lite": false
         },
         {
           "name": "M+ LaLiga",
           "url": "acestream://25ba36fb3ff78d37b304177cb5b9f9f84348d2ad",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
-          "lite": false
-        },
-        {
-          "name": "M+ LaLiga",
-          "url": "acestream://7108ad98920a87cc7dc857748e69a5d725890b98",
           "lite": false
         },
         {
@@ -3470,56 +3365,6 @@
           "lite": false
         }
       ]
-    }
-  ],
-"youtubeRadios": [
-   {
-      "id": "youtube_jijantes",
-      "name": "Jijantes",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@GerardRomerotv",
-      "enabled": true,
-      "audioOnly": true
-    },
- {
-      "id": "youtube_chiringuito",
-      "name": "Chiringuito",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@ChiringuitoTvInside",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_soymotor",
-      "name": "SoyMotor F1",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@SoyMotor",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_pickandroll",
-      "name": "Pick&Roll Bàsquet",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@PickandRollTV",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_neumatico",
-      "name": "Neumático Inter MotoGP",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@NeumaticoIntermedioNI",
-      "enabled": true,
-      "audioOnly": true
-    },
-{
-      "id": "youtube_fransantaclara",
-      "name": "Fransantaclara MotoGP",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@fransantaclara",
-      "enabled": true,
-      "audioOnly": true
     }
   ],
   "apks": [
