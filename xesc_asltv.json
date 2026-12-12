@@ -3367,6 +3367,56 @@
       ]
     }
   ],
+"youtubeRadios": [
+   {
+      "id": "youtube_jijantes",
+      "name": "Jijantes",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@GerardRomerotv",
+      "enabled": true,
+      "audioOnly": true
+    },
+ {
+      "id": "youtube_chiringuito",
+      "name": "Chiringuito",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@ChiringuitoTvInside",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_soymotor",
+      "name": "SoyMotor F1",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@SoyMotor",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_pickandroll",
+      "name": "Pick&Roll Bàsquet",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@PickandRollTV",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_neumatico",
+      "name": "Neumático Inter MotoGP",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@NeumaticoIntermedioNI",
+      "enabled": true,
+      "audioOnly": true
+    },
+{
+      "id": "youtube_fransantaclara",
+      "name": "Fransantaclara MotoGP",
+      "type": "youtube_live",
+      "channelUrl": "https://www.youtube.com/@fransantaclara",
+      "enabled": true,
+      "audioOnly": true
+    }
+  ],
   "apks": [
     {
       "name": "AceServe Firestick",
