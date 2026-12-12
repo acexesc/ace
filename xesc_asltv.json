@@ -1305,31 +1305,6 @@
           "name": "Rally TV",
           "url": "acestream://85fa14c8e1431b78e18cc4b0104b96b21851cff0",
           "lite": false
-        },
-        {
-          "name": "Real Madrid TV",
-          "url": "acestream://a6dfe5038623b49adab1bb18154d4418329594ff",
-          "lite": false
-        },
-        {
-          "name": "Real Madrid TV",
-          "url": "acestream://94d628d301ca9e8fac2f1120e70d2f2c25f8f6cb",
-          "lite": false
-        },
-        {
-          "name": "Luz",
-          "url": "acestream://156e0fa05564d0673808644d5aeafe2a8766f975",
-          "lite": false
-        },
-        {
-          "name": "Luz",
-          "url": "acestream://a06c48306a97a6e16bffa4866a3d0f065e93e670",
-          "lite": false
-        },
-        {
-          "name": "Onetoro TV",
-          "url": "acestream://d515fddc06239e9fe1595990a7668de933a4892f",
-          "lite": false
         }
       ]
     },
