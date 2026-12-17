@@ -6,7 +6,7 @@
   "epgUrl": "https://epgshare01.online/epgshare01/",
   "msginfo": "",
   "appUpdate": {
-    "url": "http://xesc.top:8000/file/ASLTV.apk",
+    "url": "https://github.com/xescEOL/ASLTV/releases/download/v1.6.6/ASLTV-1.6.6.apk",
     "version": "1.4.0",
     "description": "- Memòria de la configuració d'àudio de cada canal.\n- Reproducció d'àudio de retransmissions en directe de YouTube.\n- Suport per a delay negatiu de l'àudio."
   },
@@ -3418,7 +3418,7 @@
     },
     {
       "name": "ASLTV",
-      "url": "http://xesc.top:8000/file/ASLTV.apk",
+      "url": "https://github.com/xescEOL/ASLTV/releases/download/v1.6.6/ASLTV-1.6.6.apk",
       "armv": 8,
       "version": "1.3.3",
       "description": "ASLTV nova versió",
@@ -3426,7 +3426,7 @@
     },
     {
       "name": "ASLTV Beta",
-      "url": "http://xesc.top:8000/file/ASLTV_beta.apk",
+      "url": "https://github.com/xescEOL/ASLTV/releases/download/v1.6.6/ASLTV-1.6.6.apk",
       "armv": 8,
       "version": "1.4.0",
       "description": "ASLTV nova versió - En proves",
