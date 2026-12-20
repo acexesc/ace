@@ -75,14 +75,14 @@
         {
           "name": "M+ LaLiga",
           "image": "http://xesc.top:8081/thmb/mlaliga1.png",
-          "url": "acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+          "url": "acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
           "epgId": "M+.LALIGA.TV.es"
         },
         {
           "name": "M+ LaLiga",
-          "url": "acestream://4d5be4a9ac0640abdaae6055e95733c7b21b799b",
+          "url": "acestream://e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
           "lite": false
         },
         {
