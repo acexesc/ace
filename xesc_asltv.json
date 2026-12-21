@@ -3358,14 +3358,6 @@
       "enabled": true,
       "audioOnly": true
     },
-  {
-      "id": "youtube_neumatico2",
-      "name": "Neumático Inter MotoGP2",
-      "type": "youtube_live",
-      "channelUrl": "https://www.youtube.com/@ControldeMision",
-      "enabled": true,
-      "audioOnly": true
-    },
 {
       "id": "youtube_fransantaclara",
       "name": "Fransantaclara MotoGP",
