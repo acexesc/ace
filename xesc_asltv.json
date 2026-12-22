@@ -140,7 +140,7 @@
         },
         {
           "name": "M+ LaLiga 2",
-          "url": "acestream://571ce113b9d600a145766443d7417eccab2e1846",
+          "url": "acestream://571ce113b9d600a145766443d7417eccab2e18466",
           "lite": false
         },
         {
@@ -3317,8 +3317,8 @@
       ]
     }
   ],
-"youtubeRadios": [
-   {
+  "youtubeRadios": [
+    {
       "id": "youtube_jijantes",
       "name": "Jijantes",
       "type": "youtube_live",
@@ -3326,7 +3326,7 @@
       "enabled": true,
       "audioOnly": true
     },
- {
+    {
       "id": "youtube_chiringuito",
       "name": "Chiringuito",
       "type": "youtube_live",
@@ -3334,7 +3334,7 @@
       "enabled": true,
       "audioOnly": true
     },
-{
+    {
       "id": "youtube_soymotor",
       "name": "SoyMotor F1",
       "type": "youtube_live",
@@ -3342,7 +3342,7 @@
       "enabled": true,
       "audioOnly": true
     },
-{
+    {
       "id": "youtube_pickandroll",
       "name": "Pick&Roll Bàsquet",
       "type": "youtube_live",
@@ -3350,7 +3350,7 @@
       "enabled": true,
       "audioOnly": true
     },
-{
+    {
       "id": "youtube_neumatico",
       "name": "Neumático Inter MotoGP",
       "type": "youtube_live",
@@ -3358,7 +3358,7 @@
       "enabled": true,
       "audioOnly": true
     },
-{
+    {
       "id": "youtube_fransantaclara",
       "name": "Fransantaclara MotoGP",
       "type": "youtube_live",
