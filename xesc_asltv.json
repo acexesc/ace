@@ -1820,6 +1820,12 @@
           "name": "Movistar+ Baloncesto 5",
           "url": "acestream://a42e875cf6809d8995aeff48f5f10e9ab31b2a9a",
           "lite": false
+        },
+        {
+          "name": "Pimple TV Euroleague 🇷🇺",
+          "image": "https://karate.ru/media/photos/2025/04/09/pimpletv-913727_349620.jpeg",
+          "url": "acestream://016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc",
+          "lite": true
         }
       ]
     },
