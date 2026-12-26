@@ -3086,6 +3086,52 @@
           "epgId": "TV3.es"
         },
         {
+          "name": "La 1",
+          "url": "acestream://7153e143b810e31b49f708483fec37add6ef8358",
+          "lite": false,
+          "image": "https://www.marketingdirecto.com/wp-content/uploads/2011/11/la-1-tve.jpg"
+        },
+        {
+          "name": "La 1",
+          "url": "acestream://ca91df96685977ccd96d2813eec3d2624a0d1bf7",
+          "lite": false
+        },
+        {
+          "name": "La 1",
+          "url": "acestream://37e00ac50993ec2a5c6bc56f4220b6bbfa9b3728",
+          "lite": false
+        },
+        {
+          "name": "La 1",
+          "url": "acestream://af2443ecb57d667056becc5acd0c6c2962756f35",
+          "lite": false
+        },
+        {
+          "name": "La 1",
+          "url": "acestream://fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a",
+          "lite": false
+        },
+        {
+          "name": "Cuatro",
+          "url": "acestream://f053eef7ff36bd5111a75b7b04164afc126ea197",
+          "lite": false,
+          "image": "https://album.mediaset.es/eimg/2017/02/23/UKq7UlVtiPziPNExyUIWy.jpg"
+        },
+        {
+          "name": "Telecinco",
+          "url": "acestream://4201cc207063f2ab9708b6a68ec6f820cbdb9782",
+          "lite": false,
+          "image": "https://e7.pngegg.com/pngimages/519/905/png-clipart-telecinco-television-espanola-television-rtve-others-television-blue.png"
+        },
+        {
+          "name": "Esport3",
+          "image": "https://diretele.com/wp-content/uploads/2018/09/esport-3-en-directo.png",
+          "url": "https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
+          "lite": true,
+          "epgfile": "epg_ripper_ES1.xml.gz",
+          "epgId": "Esport.3.es"
+        },
+        {
           "name": "Esport3",
           "url": "acestream://af29bd066eab597e8c8e61070c85dc7d35b2678f",
           "lite": false
@@ -3101,12 +3147,12 @@
           "lite": false
         },
         {
-          "name": "Esport3",
-          "image": "https://diretele.com/wp-content/uploads/2018/09/esport-3-en-directo.png",
-          "url": "https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
+          "name": "Teledeporte",
+          "image": "https://r2.thesportsdb.com/images/media/channel/logo/zmv2oo1748079471.png",
+          "url": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
           "lite": true,
           "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "Esport.3.es"
+          "epgId": "Teledeporte.es"
         },
         {
           "name": "Teledeporte",
@@ -3124,21 +3170,13 @@
           "lite": false
         },
         {
-          "name": "Teledeporte",
-          "image": "https://r2.thesportsdb.com/images/media/channel/logo/zmv2oo1748079471.png",
-          "url": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-          "lite": true,
-          "epgfile": "epg_ripper_ES1.xml.gz",
-          "epgId": "Teledeporte.es"
-        },
-        {
-          "name": "3CAT Doraemon",
+          "name": "3CAT Doraemon 24h",
           "image": "https://www.kindpng.com/picc/m/600-6001825_doraemon-en-transparent-doraemon-logo-png-png-download.png",
           "url": "https://fast-tailor.3catdirectes.cat/v1/channel/doraemon/hls.m3u8",
           "lite": false
         },
         {
-          "name": "3CAT Doraemon",
+          "name": "3CAT Anime 24h",
           "image": "https://img.3cat.cat/multimedia/jpg/2/7/1795769910772_1200.jpg",
           "url": "https://directes-tv-es.3catdirectes.cat/live-content/tem2-hls/master.m3u8",
           "lite": false
@@ -3233,71 +3271,6 @@
           "name": "Radio Marca Barcelona",
           "image": "https://static.mytuner.mobi/media/tvos_radios/076/radio-marca.60356e7b.png",
           "url": "https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream",
-          "lite": false
-        },
-        {
-          "name": "Cuatro",
-          "url": "acestream://f053eef7ff36bd5111a75b7b04164afc126ea197",
-          "lite": false
-        },
-        {
-          "name": "La 1",
-          "url": "acestream://7153e143b810e31b49f708483fec37add6ef8358",
-          "lite": false
-        },
-        {
-          "name": "La 1",
-          "url": "acestream://ca91df96685977ccd96d2813eec3d2624a0d1bf7",
-          "lite": false
-        },
-        {
-          "name": "La 1",
-          "url": "acestream://37e00ac50993ec2a5c6bc56f4220b6bbfa9b3728",
-          "lite": false
-        },
-        {
-          "name": "La 1",
-          "url": "acestream://af2443ecb57d667056becc5acd0c6c2962756f35",
-          "lite": false
-        },
-        {
-          "name": "La 1",
-          "url": "acestream://fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a",
-          "lite": false
-        },
-        {
-          "name": "La 2",
-          "url": "acestream://1d7881eac4a9715f7e860a2aa941a2578ada804e",
-          "lite": false
-        },
-        {
-          "name": "La 2",
-          "url": "acestream://8837edc120f90ca57f7950efe0ba742ca1ff350f",
-          "lite": false
-        },
-        {
-          "name": "Telecinco",
-          "url": "acestream://4201cc207063f2ab9708b6a68ec6f820cbdb9782",
-          "lite": false
-        },
-        {
-          "name": "A Punt",
-          "url": "acestream://7d7df6d636f90879b3585b0314249896e80d8c6b",
-          "lite": false
-        },
-        {
-          "name": "A Punt",
-          "url": "acestream://52732c9aa21dcbf8602b354bbc09274ed7b89878",
-          "lite": false
-        },
-        {
-          "name": "A Punt",
-          "url": "acestream://86598061ee84d3eda0026f04f9f7cc55fb4f895a",
-          "lite": false
-        },
-        {
-          "name": "A Punt",
-          "url": "acestream://c6c151ad643e1c04287ffb39205bbb40032c196a",
           "lite": false
         }
       ]
