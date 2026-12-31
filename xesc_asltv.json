@@ -172,7 +172,7 @@
           "name": "Ziggo Sports 2 🇳🇱",
           "image": "https://ik.imagekit.io/tp/20220204-ziggo-logo.png",
           "url": "acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027",
-          "lite": false,
+          "lite": true,
           "epgfile": "epg_ripper_NL1.xml.gz",
           "epgId": "Ziggo.Sport.2.nl"
         },
